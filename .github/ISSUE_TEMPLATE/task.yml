@@ -1,0 +1,30 @@
+name: Task
+description: Concrete work to be picked up
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to happen
+      description: Describe the work concretely enough that either of us could pick it up.
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How do we know this is finished?
+      placeholder: |
+        - `docs/metadata-schema.md` exists and lists every field the platform caches
+        - Each field says why it's cached and what breaks without it
+    validations:
+      required: true
+
+  - type: textarea
+    id: depends
+    attributes:
+      label: Blocked by
+      description: Other issues or decisions this waits on. Leave empty if nothing.
+    validations:
+      required: false

@@ -1,0 +1,45 @@
+name: Design question
+description: Something we need to decide before it can be built
+labels: ["spec"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For open architecture questions — the kind of thing that ends in a
+        document under `docs/`, not a commit of code.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: What do we need to decide?
+      placeholder: How does the proxy validate a token without a round-trip to the platform on every request?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Why it matters
+      description: What is blocked on this, or what breaks if we get it wrong?
+    validations:
+      required: true
+
+  - type: textarea
+    id: options
+    attributes:
+      label: Options considered
+      description: Rough directions, if you already have some. Include the tradeoffs you can see.
+      placeholder: |
+        1. Shared secret on each proxy node — fast, but rotation is painful
+        2. Public key verification — slower, but nodes hold no secret
+    validations:
+      required: false
+
+  - type: textarea
+    id: unknowns
+    attributes:
+      label: What we don't know yet
+      description: Anything that needs looking up or measuring before deciding.
+    validations:
+      required: false

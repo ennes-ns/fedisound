@@ -1,0 +1,19 @@
+# Secrets — signing keys, DB credentials, proxy node config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local scratch — notes that aren't ready to be a spec yet
+scratch/
